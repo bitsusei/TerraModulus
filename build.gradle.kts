@@ -11,7 +11,7 @@ plugins {
     kotlin("kapt") version "2.3.21"
 }
 
-version = "0.0.1"
+version = "0.0.2"
 
 repositories {
     mavenCentral()
@@ -32,7 +32,6 @@ project(":ferricia") {
     // somehow, .cargo extension is unusable
     tasks.register<CargoTask>("buildClient") {
         args = listOf("-F", "client")
-        println(outputFile.get())
     }
     tasks.register<CargoTask>("buildServer") {
         args = listOf("-F", "server")
